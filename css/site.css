@@ -224,3 +224,28 @@ body::after{content:"";position:fixed;inset:-60%;z-index:90;pointer-events:none;
 @keyframes fv-grao{0%{transform:translate(0,0)}16%{transform:translate(-4%,3%)}33%{transform:translate(3%,-5%)}50%{transform:translate(-2%,6%)}66%{transform:translate(5%,1%)}83%{transform:translate(-5%,-3%)}}
 @media (max-width:900px){body::after{opacity:.06}}
 @media (prefers-reduced-motion:reduce){body::before,body::after{animation:none}}
+
+/* bichos de flash dos cards dele, sutis no fundo */
+.hero,.sec{position:relative;isolation:isolate;overflow-x:clip}
+.bicho{position:absolute;z-index:-1;pointer-events:none;opacity:.075;height:auto;width:clamp(150px,15vw,250px)}
+.b-h1{display:none;left:6%;top:30%;transform:rotate(-8deg);width:clamp(180px,17vw,300px)}
+.b-h2{display:none;right:6%;bottom:16%;transform:rotate(6deg);width:clamp(170px,15vw,270px)}
+@media (min-width:1100px){.b-h1,.b-h2{display:block}}
+.b-1{left:-1%;top:48px;transform:rotate(-10deg)}
+.b-2{right:1%;top:36px;transform:rotate(4deg);width:clamp(120px,11vw,190px)}
+.b-3{right:-1%;bottom:40px;transform:scaleX(-1) rotate(-6deg)}
+.b-4{right:2%;top:50px;transform:scaleX(-1) rotate(-8deg)}
+.b-5{left:1%;top:40px;transform:rotate(-4deg);width:clamp(120px,11vw,190px)}
+.b-6{right:0;bottom:30px;transform:rotate(5deg)}
+.b-7{left:-2%;bottom:60px;transform:rotate(-12deg)}
+.b-8{left:0;top:60px;transform:scaleX(-1) rotate(4deg)}
+.b-9{right:2%;bottom:80px;transform:rotate(-5deg);width:clamp(120px,11vw,190px)}
+.b-10{right:1%;top:44px;transform:scaleX(-1) rotate(-10deg)}
+@media (max-width:760px){
+  .bicho{width:104px;opacity:.06}
+  .b-1{left:-34px;top:24px}.b-2{right:-26px;top:16px;width:84px}
+  .b-3{right:-30px;bottom:20px}.b-4{right:-34px;top:20px}
+  .b-5{left:-24px;top:20px;width:84px}.b-6{right:-30px;bottom:14px}
+  .b-7{left:-36px;bottom:24px}.b-8{left:-32px;top:22px}.b-9{right:-24px;bottom:30px;width:84px}
+  .b-10{right:-34px;top:20px}
+}
